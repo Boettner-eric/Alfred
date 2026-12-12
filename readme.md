@@ -11,6 +11,7 @@ Feel free to create an issue or open a pull request.
 - [Bluetooth Connector](./bluetooth-connector/) - connect/disconnect bluetooth devices and use a hotkey to connect airpods
 - [Display Control](./display-control/) - set brightness on built-in and external displays and switch monitor inputs
 - [Calendar](./meetings-calendar/) - view upcoming events and join meetings from Alfred
+- [Keyboard Brightness](./keyboard-brightness/) - set the keyboard backlight to a level and toggle auto-brightness
 - [Gitlab](./gitlab/) - view MRs, user profiles and repos in your org's gitlab instance
 - [Github](./github/) - view repos and prs for a github user
 - [Obsidian](./obsidian/) - check off tasks and habits in today's daily note and view reminders
@@ -37,7 +38,6 @@ I also use a few other alfred workflows that I have modified or downloaded from 
 
 - [Alfred Theme Switcher (Fork)](https://github.com/Boettner-eric/alfred-theme-switcher)
 - [Bluetooth battery](https://alfred.app/workflows/zeitlings/bluetooth-device-battery/)
-- [Keyboard brightness](https://alfred.app/workflows/zeitlings/keyboard-brightness/)
 - [Window switcher](https://alfred.app/workflows/alfredapp/window-switcher/)
 - ~~[Airpods connector](https://github.com/mariuskiessling/alfred-airpods-connector)~~ (deprecated)
 
