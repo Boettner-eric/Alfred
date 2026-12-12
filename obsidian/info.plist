@@ -12,7 +12,7 @@
 		<array>
 			<dict>
 				<key>destinationuid</key>
-				<string>A543DF11-5968-4C16-A4AA-504056878077</string>
+				<string>E7A78B68-E8EC-4F69-995B-9C50E1B7679F</string>
 				<key>modifiers</key>
 				<integer>0</integer>
 				<key>modifiersubtext</key>
@@ -21,6 +21,8 @@
 				<false/>
 			</dict>
 		</array>
+		<key>0513F80F-11DE-4DDB-B1D2-DEBEFEAB5ABF</key>
+		<array/>
 		<key>1AD112E6-21BB-473F-8BD0-5F2A36EA8C8D</key>
 		<array>
 			<dict>
@@ -38,7 +40,7 @@
 		<array>
 			<dict>
 				<key>destinationuid</key>
-				<string>A543DF11-5968-4C16-A4AA-504056878077</string>
+				<string>E7A78B68-E8EC-4F69-995B-9C50E1B7679F</string>
 				<key>modifiers</key>
 				<integer>0</integer>
 				<key>modifiersubtext</key>
@@ -51,7 +53,7 @@
 		<array>
 			<dict>
 				<key>destinationuid</key>
-				<string>A543DF11-5968-4C16-A4AA-504056878077</string>
+				<string>E7A78B68-E8EC-4F69-995B-9C50E1B7679F</string>
 				<key>modifiers</key>
 				<integer>0</integer>
 				<key>modifiersubtext</key>
@@ -87,7 +89,7 @@
 		<array>
 			<dict>
 				<key>destinationuid</key>
-				<string>A543DF11-5968-4C16-A4AA-504056878077</string>
+				<string>E7A78B68-E8EC-4F69-995B-9C50E1B7679F</string>
 				<key>modifiers</key>
 				<integer>0</integer>
 				<key>modifiersubtext</key>
@@ -143,7 +145,7 @@
 		<array>
 			<dict>
 				<key>destinationuid</key>
-				<string>A543DF11-5968-4C16-A4AA-504056878077</string>
+				<string>E7A78B68-E8EC-4F69-995B-9C50E1B7679F</string>
 				<key>modifiers</key>
 				<integer>0</integer>
 				<key>modifiersubtext</key>
@@ -171,6 +173,21 @@
 				<integer>1048576</integer>
 				<key>modifiersubtext</key>
 				<string>Open in Obsidian</string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>E7A78B68-E8EC-4F69-995B-9C50E1B7679F</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>A543DF11-5968-4C16-A4AA-504056878077</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>sourceoutputuid</key>
+				<string>803485C2-8B14-473F-9952-285C617BB57F</string>
 				<key>vitoclose</key>
 				<false/>
 			</dict>
@@ -511,6 +528,38 @@
 			<key>version</key>
 			<integer>1</integer>
 		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>conditions</key>
+				<array>
+					<dict>
+						<key>inputstring</key>
+						<string>{var:notify}</string>
+						<key>matchcasesensitive</key>
+						<false/>
+						<key>matchmode</key>
+						<integer>5</integer>
+						<key>matchstring</key>
+						<string></string>
+						<key>outputlabel</key>
+						<string>notify</string>
+						<key>uid</key>
+						<string>803485C2-8B14-473F-9952-285C617BB57F</string>
+					</dict>
+				</array>
+				<key>elselabel</key>
+				<string></string>
+				<key>hideelse</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.utility.conditional</string>
+			<key>uid</key>
+			<string>E7A78B68-E8EC-4F69-995B-9C50E1B7679F</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
 	</array>
 	<key>readme</key>
 	<string>Daily note tasks (dl), habits (hb), adding tasks (ta) and Reminder plugin reminders (rm) from Obsidian.
@@ -593,9 +642,16 @@ See https://github.com/Boettner-eric/Alfred/ for more info</string>
 		<key>A543DF11-5968-4C16-A4AA-504056878077</key>
 		<dict>
 			<key>xpos</key>
-			<real>615</real>
+			<real>750</real>
 			<key>ypos</key>
 			<real>215</real>
+		</dict>
+		<key>E7A78B68-E8EC-4F69-995B-9C50E1B7679F</key>
+		<dict>
+			<key>xpos</key>
+			<real>675</real>
+			<key>ypos</key>
+			<real>245</real>
 		</dict>
 	</dict>
 	<key>userconfigurationconfig</key>
@@ -725,6 +781,25 @@ See https://github.com/Boettner-eric/Alfred/ for more info</string>
 			<string>textfield</string>
 			<key>variable</key>
 			<string>tomorrow_heading</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<false/>
+				<key>required</key>
+				<false/>
+				<key>text</key>
+				<string>Notify on note changes</string>
+			</dict>
+			<key>description</key>
+			<string></string>
+			<key>label</key>
+			<string>Notifications</string>
+			<key>type</key>
+			<string>checkbox</string>
+			<key>variable</key>
+			<string>notify</string>
 		</dict>
 	</array>
 	<key>version</key>
