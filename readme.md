@@ -9,6 +9,7 @@ Feel free to create an issue or open a pull request.
 - [Audio Source Switcher](./audio-source/) - switch between audio devices, globally mute input and set scenes
 - [Bookmarks](./bookmarks/) - jump to webpages quickly
 - [Bluetooth Connector](./bluetooth-connector/) - connect/disconnect bluetooth devices and use a hotkey to connect airpods
+- [Display Control](./display-control/) - set brightness on built-in and external displays and switch monitor inputs
 - [Calendar](./meetings-calendar/) - view upcoming events and join meetings from Alfred
 - [Gitlab](./gitlab/) - view MRs, user profiles and repos in your org's gitlab instance
 - [Github](./github/) - view repos and prs for a github user

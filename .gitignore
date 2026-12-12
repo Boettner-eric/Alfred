@@ -66,3 +66,5 @@ github/tmp.users.json
 github/avatars/
 
 workflow-manager/workflows.json
+display-control/display
+display-control/levels.json
