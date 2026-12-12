@@ -98,4 +98,7 @@ def update_meeting_subtitle($meeting):
   + (if (.variables.cache_time | type) == "number"
       then calculate_rerun(.variables.cache_time)
       else {"rerun": 1} end)
-| .items |= (map(select((is_excluded(.) or is_hidden(.)) | not)) | map(update_meeting_subtitle(.) | add_hide_mod))
+# items without a time are warnings from meetings.py and pass through as is. account and
+# calendar are only for meetings.py, so Alfred doesn't get them.
+| .items |= (map(select((is_excluded(.) or is_hidden(.)) | not))
+    | map(if has("time") then update_meeting_subtitle(.) | add_hide_mod else . end | del(.account, .calendar)))

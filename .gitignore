@@ -41,6 +41,8 @@ slack/emotes/*
 meetings.json
 meetings-calendar/hidden.json
 meetings-calendar/auth.pid
+meetings-calendar/calendars.json
+meetings-calendar/calendar_list.json
 debug_cal.json
 scratch.json
 merge.json

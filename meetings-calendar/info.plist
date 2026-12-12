@@ -80,6 +80,32 @@
 				<false/>
 			</dict>
 		</array>
+		<key>6C1F7E2A-3B4D-4E8F-9A10-2B3C4D5E6F70</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>7D2A8F3B-4C5E-4F90-8B21-3C4D5E6F7081</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>7D2A8F3B-4C5E-4F90-8B21-3C4D5E6F7081</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>8E3B904C-5D6F-4091-9C32-4D5E6F708192</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<true/>
+			</dict>
+		</array>
 		<key>8948D437-B19B-4080-ABDA-2E0FE02B9D8F</key>
 		<array>
 			<dict>
@@ -338,6 +364,104 @@ disown</string>
 		<dict>
 			<key>config</key>
 			<dict>
+				<key>alfredfiltersresults</key>
+				<true/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>0</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<false/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>keyword</key>
+				<string>mcc</string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<false/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>1</integer>
+				<key>runningsubtext</key>
+				<string>Loading accounts…</string>
+				<key>script</key>
+				<string>./calendar-accounts.sh</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string>choose which calendars mt shows</string>
+				<key>title</key>
+				<string>Calendars</string>
+				<key>type</key>
+				<integer>5</integer>
+				<key>withspace</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>6C1F7E2A-3B4D-4E8F-9A10-2B3C4D5E6F70</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<true/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>0</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<false/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>keyword</key>
+				<string></string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<false/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>1</integer>
+				<key>runningsubtext</key>
+				<string>Loading calendars…</string>
+				<key>script</key>
+				<string>./calendar-picker.sh</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string>check the calendars mt shows</string>
+				<key>title</key>
+				<string>Calendars</string>
+				<key>type</key>
+				<integer>5</integer>
+				<key>withspace</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>7D2A8F3B-4C5E-4F90-8B21-3C4D5E6F7081</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
 				<key>browser</key>
 				<string></string>
 				<key>skipqueryencode</key>
@@ -419,6 +543,29 @@ disown</string>
 			<string>895C0F8A-29CE-4518-9C6A-8FD325D9E3AD</string>
 			<key>version</key>
 			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>script</key>
+				<string>./toggle-calendar.sh "$1"</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>type</key>
+				<integer>11</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.script</string>
+			<key>uid</key>
+			<string>8E3B904C-5D6F-4091-9C32-4D5E6F708192</string>
+			<key>version</key>
+			<integer>2</integer>
 		</dict>
 		<dict>
 			<key>config</key>
@@ -632,6 +779,24 @@ See more at: https://github.com/Boettner-eric/Alfred/</string>
 			<key>ypos</key>
 			<real>285</real>
 		</dict>
+		<key>6C1F7E2A-3B4D-4E8F-9A10-2B3C4D5E6F70</key>
+		<dict>
+			<key>note</key>
+			<string>pick an account to choose its calendars</string>
+			<key>xpos</key>
+			<integer>85</integer>
+			<key>ypos</key>
+			<integer>600</integer>
+		</dict>
+		<key>7D2A8F3B-4C5E-4F90-8B21-3C4D5E6F7081</key>
+		<dict>
+			<key>note</key>
+			<string>check the calendars mt shows</string>
+			<key>xpos</key>
+			<integer>245</integer>
+			<key>ypos</key>
+			<integer>600</integer>
+		</dict>
 		<key>80396059-8294-4051-93AD-964527A5A135</key>
 		<dict>
 			<key>note</key>
@@ -658,6 +823,15 @@ See more at: https://github.com/Boettner-eric/Alfred/</string>
 			<real>85</real>
 			<key>ypos</key>
 			<real>440</real>
+		</dict>
+		<key>8E3B904C-5D6F-4091-9C32-4D5E6F708192</key>
+		<dict>
+			<key>note</key>
+			<string>toggle a calendar, alfred stays open</string>
+			<key>xpos</key>
+			<integer>470</integer>
+			<key>ypos</key>
+			<integer>600</integer>
 		</dict>
 		<key>93515AC2-F8CB-4389-A745-EA5B6D1FDBA3</key>
 		<dict>
