@@ -14,7 +14,7 @@
           title: (if $many then "\($display.name): \(.name)" else .name end),
           subtitle: (if $now == .code then "current input" else "switch \($display.name) to \(.name) (\(.code))" end),
           match: "\($display.name) \(.name)",
-          icon: {type: "fileicon", path: "/System/Library/PreferencePanes/Displays.prefPane"},
+          icon: {path: "icons/monitor.png"},
           arg: .code,
           variables: {display: ($display.id | tostring), input_name: .name, display_name: $display.name}
         }

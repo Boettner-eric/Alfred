@@ -6,7 +6,7 @@
 
 def icon:
   if .builtin then {path: "icons/macbook.png"}
-  else {type: "fileicon", path: "/System/Library/PreferencePanes/Displays.prefPane"} end;
+  else {path: "icons/monitor.png"} end;
 
 def level: if .builtin then .brightness else $levels[.id | tostring] end;
 

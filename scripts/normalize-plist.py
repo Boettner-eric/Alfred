@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # Git clean filter: canonical ordering for Alfred info.plist so re-saves from Alfred don't show up as diffs.
 # Usage: python3 scripts/normalize-plist.py < info.plist > normalized.plist
+import os
 import plistlib
 import re
 import sys
@@ -17,6 +18,11 @@ def normalize(d):
 
 raw = sys.stdin.buffer.read()
 try:
-    sys.stdout.write(normalize(plistlib.loads(raw)))
+    out = normalize(plistlib.loads(raw)).encode()
 except Exception:
-    sys.stdout.buffer.write(raw)
+    out = raw
+try:
+    sys.stdout.buffer.write(out)
+    sys.stdout.flush()
+except BrokenPipeError:
+    os.dup2(os.open(os.devnull, os.O_WRONLY), sys.stdout.fileno())
